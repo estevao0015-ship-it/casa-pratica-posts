@@ -85,3 +85,42 @@ Kit com 3 cestos organizadores de bambu com forro, para separar e guardar o que 
 
 #publi
 ```
+
+---
+
+## Post 4 — Hoje (31/12) às 21h30
+
+![Imagem do post 4](https://raw.githubusercontent.com/estevao0015-ship-it/casa-pratica-posts/main/2026-12-31/post-04-campanha-1-1.jpg)
+
+Imagem: https://raw.githubusercontent.com/estevao0015-ship-it/casa-pratica-posts/main/2026-12-31/post-04-campanha-1-1.jpg
+
+Texto:
+
+```
+⏳ À meia-noite começa o 1.1 da Shopee!
+
+Separei achadinhos de casa para começar 2027 com tudo mais organizado: porta-ovos, organizador de pia, potes para a despensa e mais.
+
+🥚 Um gostinho: porta-ovos acrílico para até 32 ovos
+👉 https://s.shopee.com.br/115hCenfzb
+
+🔔 Ative o sino do canal para não perder os próximos links.
+
+#publi
+```
+
+
+---
+
+## Post 5 — Hoje (31/12) às 23h30
+
+Imagem: sem imagem
+
+Texto:
+
+```
+🌙 Ano novo chegando, e o 1.1 também!
+⏰ Faltam 30 minutos. Aproveite para abrir o app da Shopee e ver os cupons disponíveis. Logo depois da meia-noite eu posto aqui a lista com os links.
+
+#publi
+```
